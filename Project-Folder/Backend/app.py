@@ -61,8 +61,8 @@ def update_student(student_id):
     student["course"] = data.get("course", student["course"])
 
     return jsonify(student), 200
-    
-   @app.route('/students/<int:student_id>', methods=['DELETE'])
+
+@app.route('/students/<int:student_id>', methods=['DELETE'])
 def delete_student(student_id):
     global students
 
